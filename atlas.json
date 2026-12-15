@@ -166,16 +166,19 @@
           {
             "form": "Spəṇtō.δāta",
             "language": "Avestan",
-            "translit": "Spentodata"
+            "translit": "Spentodata",
+            "pron": "spen-toh-DAH-ta"
           },
           {
             "form": "Spandyād",
-            "language": "Middle Persian"
+            "language": "Middle Persian",
+            "pron": "span-DYAHD"
           },
           {
             "form": "اسفندیار",
             "language": "Persian",
-            "translit": "Esfandiyār"
+            "translit": "Esfandiyār",
+            "pron": "es-fan-dee-YAR"
           }
         ],
         "roots": [
@@ -183,13 +186,15 @@
             "id": "pie-kwen-holy",
             "form": "*ḱwen-to-",
             "language": "Proto-Indo-European",
-            "meaning": "holy, sacred (orig. \"swelling, increasing\")"
+            "meaning": "holy, sacred (orig. \"swelling, increasing\")",
+            "pron": "KWEN-toh"
           },
           {
             "id": "pie-deh3-give",
             "form": "*deh₃-",
             "language": "Proto-Indo-European",
-            "meaning": "to give"
+            "meaning": "to give",
+            "pron": "DEH-"
           }
         ],
         "meaning": "\"created by the Holy (spenta)\"",
@@ -278,14 +283,16 @@
           {
             "name": "Shaghad",
             "role": "half-brother",
-            "note": "Son of Zal by a slave woman; engineers Rostam's death"
+            "note": "Son of Zal by a slave woman; engineers Rostam's death",
+            "sharedParent": "Zal"
           }
         ],
         "children": [
           {
             "name": "Sohrab",
             "role": "son",
-            "note": "By Tahmineh; slain unknowingly by Rostam"
+            "note": "By Tahmineh; slain unknowingly by Rostam",
+            "otherParent": "Tahmineh"
           },
           {
             "name": "Faramarz",
@@ -307,17 +314,20 @@
         "forms": [
           {
             "form": "Rōdastahm / Rōtastahm",
-            "language": "Middle Persian"
+            "language": "Middle Persian",
+            "pron": "roh-das-TAHM / roh-tas-TAHM"
           },
           {
             "form": "رستم",
             "language": "Persian",
-            "translit": "Rostam"
+            "translit": "Rostam",
+            "pron": "ros-TAM"
           },
           {
             "form": "Tahamtan",
             "language": "Persian",
-            "note": "epithet \"strong-bodied\""
+            "note": "epithet \"strong-bodied\"",
+            "pron": "ta-ham-TAN"
           }
         ],
         "roots": [
@@ -325,7 +335,8 @@
             "id": "ir-taxma",
             "form": "*taxma-",
             "language": "Old Iranian",
-            "meaning": "brave, strong"
+            "meaning": "brave, strong",
+            "pron": "TAKH-ma"
           }
         ],
         "meaning": "\"grown tall / strong of growth\"",
@@ -395,21 +406,25 @@
         "forms": [
           {
             "form": "Aži Dahāka",
-            "language": "Avestan"
+            "language": "Avestan",
+            "pron": "AH-zhee da-HAH-ka"
           },
           {
             "form": "Dahāg / Azdahāg",
-            "language": "Middle Persian"
+            "language": "Middle Persian",
+            "pron": "da-HAHG / az-da-HAHG"
           },
           {
             "form": "ضحاک",
             "language": "Persian",
             "translit": "Zahhāk",
-            "note": "Arabicised form"
+            "note": "Arabicised form",
+            "pron": "zah-HAHK"
           },
           {
             "form": "Aždahak",
-            "language": "Armenian"
+            "language": "Armenian",
+            "pron": "azh-da-HAK"
           }
         ],
         "roots": [
@@ -417,7 +432,8 @@
             "id": "pie-snake",
             "form": "*h₁ógʷʰis",
             "language": "Proto-Indo-European",
-            "meaning": "snake, serpent"
+            "meaning": "snake, serpent",
+            "pron": "OG-whis"
           }
         ],
         "meaning": "\"the serpent Dahāka\" (dahāka itself unexplained)",
@@ -467,16 +483,19 @@
         "forms": [
           {
             "form": "mərəγō saēnō",
-            "language": "Avestan"
+            "language": "Avestan",
+            "pron": "MEH-reh-ghoh SAH-eh-noh"
           },
           {
             "form": "Sēnmurw",
-            "language": "Middle Persian"
+            "language": "Middle Persian",
+            "pron": "sayn-MOORV"
           },
           {
             "form": "سیمرغ",
             "language": "Persian",
-            "translit": "Sīmorgh"
+            "translit": "Sīmorgh",
+            "pron": "see-MORGH"
           }
         ],
         "roots": [
@@ -484,13 +503,15 @@
             "id": "pie-sun-eagle",
             "form": "*ćyainá-",
             "language": "Proto-Indo-Iranian",
-            "meaning": "eagle, bird of prey"
+            "meaning": "eagle, bird of prey",
+            "pron": "chyai-NAH"
           },
           {
             "id": "ir-bird",
             "form": "*mr̥ga-",
             "language": "Proto-Indo-Iranian",
-            "meaning": "wild animal → bird"
+            "meaning": "wild animal → bird",
+            "pron": "MRIG-a"
           }
         ],
         "meaning": "\"eagle-bird\"",
@@ -560,7 +581,8 @@
           {
             "name": "Forud",
             "role": "half-brother",
-            "note": "Son of Siyavash by Jarireh"
+            "note": "Son of Siyavash by Jarireh",
+            "sharedParent": "Siyavash"
           }
         ],
         "notes": "He leaves no heir; the throne passes to Lohrasp."
@@ -570,20 +592,24 @@
           {
             "form": "Kauui Haosrauuah",
             "language": "Avestan",
-            "translit": "Kavi Haosravah"
+            "translit": "Kavi Haosravah",
+            "pron": "KAH-vee how-SRAH-vah"
           },
           {
             "form": "Kay Husraw",
-            "language": "Middle Persian"
+            "language": "Middle Persian",
+            "pron": "kay hoos-ROH"
           },
           {
             "form": "کیخسرو",
             "language": "Persian",
-            "translit": "Kay Khosrow"
+            "translit": "Kay Khosrow",
+            "pron": "kay khos-ROH"
           },
           {
             "form": "Khosrow / Chosroes",
-            "language": "Persian / Greek"
+            "language": "Persian / Greek",
+            "pron": "khos-ROH / KOZ-roh-eez"
           }
         ],
         "roots": [
@@ -591,13 +617,15 @@
             "id": "ir-kavi",
             "form": "*kawi-",
             "language": "Proto-Indo-Iranian",
-            "meaning": "poet-seer → king"
+            "meaning": "poet-seer → king",
+            "pron": "KA-wee"
           },
           {
             "id": "pie-klewos",
             "form": "*ḱléwos",
             "language": "Proto-Indo-European",
-            "meaning": "fame, glory (lit. \"what is heard\")"
+            "meaning": "fame, glory (lit. \"what is heard\")",
+            "pron": "KLEH-wos"
           }
         ],
         "meaning": "\"king (kavi) of good fame\"",
@@ -675,7 +703,8 @@
           {
             "name": "Neoptolemus",
             "role": "son",
-            "note": "Also called Pyrrhus"
+            "note": "Also called Pyrrhus",
+            "otherParent": "Deidamia"
           }
         ],
         "notes": "Patroclus is his companion, not kin."
@@ -685,11 +714,13 @@
           {
             "form": "Ἀχιλλεύς",
             "language": "Ancient Greek",
-            "translit": "Akhilleús"
+            "translit": "Akhilleús",
+            "pron": "ah-khil-LEH-oos"
           },
           {
             "form": "Achilles",
-            "language": "Latin"
+            "language": "Latin",
+            "pron": "uh-KIL-eez"
           }
         ],
         "roots": [],
@@ -781,30 +812,36 @@
         "siblings": [
           {
             "name": "Iphicles",
-            "role": "twin half-brother"
+            "role": "twin half-brother",
+            "sharedParent": "Alcmene"
           },
           {
             "name": "Athena",
-            "role": "half-sister"
+            "role": "half-sister",
+            "sharedParent": "Zeus"
           },
           {
             "name": "Apollo",
-            "role": "half-brother"
+            "role": "half-brother",
+            "sharedParent": "Zeus"
           }
         ],
         "children": [
           {
             "name": "Hyllus",
             "role": "son",
-            "note": "By Deianira; ancestor of the Heracleidae"
+            "note": "By Deianira; ancestor of the Heracleidae",
+            "otherParent": "Deianira"
           },
           {
             "name": "Telephus",
-            "role": "son"
+            "role": "son",
+            "otherParent": "Auge"
           },
           {
             "name": "Tlepolemus",
-            "role": "son"
+            "role": "son",
+            "otherParent": "Astyoche"
           }
         ],
         "notes": "Spartan and Macedonian kings claimed descent from Heracles."
@@ -814,11 +851,13 @@
           {
             "form": "Ἡρακλῆς",
             "language": "Ancient Greek",
-            "translit": "Hēraklês"
+            "translit": "Hēraklês",
+            "pron": "hair-ah-KLAYS"
           },
           {
             "form": "Hercle / Hercules",
-            "language": "Etruscan / Latin"
+            "language": "Etruscan / Latin",
+            "pron": "HER-kleh / HUR-kyuh-leez"
           }
         ],
         "roots": [
@@ -826,13 +865,16 @@
             "id": "greek-hera",
             "form": "Ἥρα",
             "language": "Ancient Greek",
-            "meaning": "Hera (goddess); etymology itself uncertain (perhaps \"season / youthful\")"
+            "meaning": "Hera (goddess); etymology itself uncertain (perhaps \"season / youthful\")",
+            "translit": "Hḗra",
+            "pron": "HAIR-ah"
           },
           {
             "id": "pie-klewos",
             "form": "*ḱléwos",
             "language": "Proto-Indo-European",
-            "meaning": "fame, glory (lit. \"what is heard\")"
+            "meaning": "fame, glory (lit. \"what is heard\")",
+            "pron": "KLEH-wos"
           }
         ],
         "meaning": "\"glory of Hera\"",
@@ -894,19 +936,23 @@
         "children": [
           {
             "name": "Cerberus",
-            "role": "offspring"
+            "role": "offspring",
+            "otherParent": "Echidna"
           },
           {
             "name": "Orthrus",
-            "role": "offspring"
+            "role": "offspring",
+            "otherParent": "Echidna"
           },
           {
             "name": "Lernaean Hydra",
-            "role": "offspring"
+            "role": "offspring",
+            "otherParent": "Echidna"
           },
           {
             "name": "Chimera",
-            "role": "offspring"
+            "role": "offspring",
+            "otherParent": "Echidna"
           }
         ]
       },
@@ -915,7 +961,8 @@
           {
             "form": "Τυφῶν / Τυφωεύς",
             "language": "Ancient Greek",
-            "translit": "Typhôn / Typhōeús"
+            "translit": "Typhôn / Typhōeús",
+            "pron": "too-FOHN / too-foh-EH-oos"
           }
         ],
         "roots": [],
@@ -996,7 +1043,8 @@
           {
             "name": "Deucalion",
             "role": "son",
-            "note": "Survivor of the Greek flood"
+            "note": "Survivor of the Greek flood",
+            "otherParent": "Pronoia"
           }
         ]
       },
@@ -1005,7 +1053,8 @@
           {
             "form": "Προμηθεύς",
             "language": "Ancient Greek",
-            "translit": "Promētheús"
+            "translit": "Promētheús",
+            "pron": "pro-may-THEH-oos"
           }
         ],
         "roots": [
@@ -1013,7 +1062,8 @@
             "id": "pie-mendh-learn",
             "form": "*mendʰ-",
             "language": "Proto-Indo-European",
-            "meaning": "to learn, pay attention"
+            "meaning": "to learn, pay attention",
+            "pron": "MENDH"
           }
         ],
         "meaning": "\"forethought, fore-thinker\"",
@@ -1060,11 +1110,13 @@
           {
             "form": "φοῖνιξ",
             "language": "Ancient Greek",
-            "translit": "phoînix"
+            "translit": "phoînix",
+            "pron": "FOY-niks"
           },
           {
             "form": "Phoenix",
-            "language": "Latin"
+            "language": "Latin",
+            "pron": "FEE-niks"
           }
         ],
         "roots": [
@@ -1072,7 +1124,8 @@
             "id": "eg-wbn",
             "form": "wbn",
             "language": "Egyptian",
-            "meaning": "to rise, shine"
+            "meaning": "to rise, shine",
+            "pron": "WEH-ben (vowels unknown)"
           }
         ],
         "meaning": "\"purple-red / Phoenician / date palm\"; possibly echoing Egyptian bnw",
@@ -1148,28 +1201,33 @@
         "siblings": [
           {
             "name": "Sinfjötli",
-            "role": "half-brother"
+            "role": "half-brother",
+            "sharedParent": "Sigmund"
           },
           {
             "name": "Helgi Hundingsbane",
-            "role": "half-brother"
+            "role": "half-brother",
+            "sharedParent": "Sigmund"
           }
         ],
         "children": [
           {
             "name": "Sigmund",
             "role": "son",
-            "note": "By Gudrun"
+            "note": "By Gudrun",
+            "otherParent": "Gudrun"
           },
           {
             "name": "Svanhild",
             "role": "daughter",
-            "note": "By Gudrun"
+            "note": "By Gudrun",
+            "otherParent": "Gudrun"
           },
           {
             "name": "Aslaug",
             "role": "daughter",
-            "note": "By Brynhild, Norse tradition"
+            "note": "By Brynhild, Norse tradition",
+            "otherParent": "Brynhild"
           }
         ]
       },
@@ -1177,15 +1235,18 @@
         "forms": [
           {
             "form": "Sigurðr",
-            "language": "Old Norse"
+            "language": "Old Norse",
+            "pron": "SI-goor-thur"
           },
           {
             "form": "Sigifrid",
-            "language": "Old High German"
+            "language": "Old High German",
+            "pron": "SI-gi-frid"
           },
           {
             "form": "Siegfried",
-            "language": "German"
+            "language": "German",
+            "pron": "SEEG-freed"
           }
         ],
         "roots": [
@@ -1193,7 +1254,8 @@
             "id": "pgmc-sigi",
             "form": "*sigi-",
             "language": "Proto-Germanic",
-            "meaning": "victory (PIE *seǵʰ- \"to hold, overpower\")"
+            "meaning": "victory (PIE *seǵʰ- \"to hold, overpower\")",
+            "pron": "SI-gi"
           }
         ],
         "meaning": "\"victory-peace\" (Siegfried) / \"victory-guardian\" (Sigurd)",
@@ -1265,18 +1327,21 @@
           },
           {
             "name": "Thor",
-            "role": "half-brother"
+            "role": "half-brother",
+            "sharedParent": "Odin"
           },
           {
             "name": "Váli",
             "role": "half-brother",
-            "note": "Born to avenge him"
+            "note": "Born to avenge him",
+            "sharedParent": "Odin"
           }
         ],
         "children": [
           {
             "name": "Forseti",
-            "role": "son"
+            "role": "son",
+            "otherParent": "Nanna"
           }
         ]
       },
@@ -1284,15 +1349,18 @@
         "forms": [
           {
             "form": "Baldr",
-            "language": "Old Norse"
+            "language": "Old Norse",
+            "pron": "BAL-dur"
           },
           {
             "form": "Bældæg",
-            "language": "Old English"
+            "language": "Old English",
+            "pron": "BAL-dag"
           },
           {
             "form": "Balder / Phol",
-            "language": "Old High German"
+            "language": "Old High German",
+            "pron": "BAL-der / FOHL"
           }
         ],
         "roots": [
@@ -1300,7 +1368,8 @@
             "id": "pie-bhel-shine",
             "form": "*bʰel-",
             "language": "Proto-Indo-European",
-            "meaning": "to shine, white"
+            "meaning": "to shine, white",
+            "pron": "BHEL"
           }
         ],
         "meaning": "\"lord, brave one\", or \"shining\"",
@@ -1378,32 +1447,38 @@
           {
             "name": "Fenrir",
             "role": "son",
-            "note": "By Angrboða"
+            "note": "By Angrboða",
+            "otherParent": "Angrboða"
           },
           {
             "name": "Jörmungandr",
             "role": "son",
-            "note": "By Angrboða"
+            "note": "By Angrboða",
+            "otherParent": "Angrboða"
           },
           {
             "name": "Hel",
             "role": "daughter",
-            "note": "By Angrboða"
+            "note": "By Angrboða",
+            "otherParent": "Angrboða"
           },
           {
             "name": "Narfi",
             "role": "son",
-            "note": "By Sigyn"
+            "note": "By Sigyn",
+            "otherParent": "Sigyn"
           },
           {
             "name": "Váli",
             "role": "son",
-            "note": "By Sigyn"
+            "note": "By Sigyn",
+            "otherParent": "Sigyn"
           },
           {
             "name": "Sleipnir",
             "role": "offspring",
-            "note": "Loki as mare, with Svaðilfari"
+            "note": "Loki as mare, with Svaðilfari",
+            "otherParent": "Svaðilfari"
           }
         ],
         "notes": "Called Odin's blood-brother in the Lokasenna."
@@ -1412,7 +1487,8 @@
         "forms": [
           {
             "form": "Loki",
-            "language": "Old Norse"
+            "language": "Old Norse",
+            "pron": "LOH-kee"
           }
         ],
         "roots": [],
@@ -1476,7 +1552,8 @@
         "forms": [
           {
             "form": "Fáfnir",
-            "language": "Old Norse"
+            "language": "Old Norse",
+            "pron": "FAHV-nir"
           }
         ],
         "roots": [],
@@ -1571,30 +1648,36 @@
             "name": "Baldr",
             "role": "son",
             "note": "By Frigg",
-            "nodeId": "node-baldr"
+            "nodeId": "node-baldr",
+            "otherParent": "Frigg"
           },
           {
             "name": "Höðr",
-            "role": "son"
+            "role": "son",
+            "otherParent": "Frigg"
           },
           {
             "name": "Hermóðr",
-            "role": "son"
+            "role": "son",
+            "otherParent": "Frigg"
           },
           {
             "name": "Thor",
             "role": "son",
-            "note": "By Jörð"
+            "note": "By Jörð",
+            "otherParent": "Jörð"
           },
           {
             "name": "Váli",
             "role": "son",
-            "note": "By Rindr"
+            "note": "By Rindr",
+            "otherParent": "Rindr"
           },
           {
             "name": "Víðarr",
             "role": "son",
-            "note": "By Gríðr"
+            "note": "By Gríðr",
+            "otherParent": "Gríðr"
           },
           {
             "name": "Heimdall",
@@ -1607,19 +1690,23 @@
         "forms": [
           {
             "form": "*Wōdanaz",
-            "language": "Proto-Germanic"
+            "language": "Proto-Germanic",
+            "pron": "WOH-da-naz"
           },
           {
             "form": "Óðinn",
-            "language": "Old Norse"
+            "language": "Old Norse",
+            "pron": "OH-thin"
           },
           {
             "form": "Wōden",
-            "language": "Old English"
+            "language": "Old English",
+            "pron": "WOH-den"
           },
           {
             "form": "Wuotan",
-            "language": "Old High German"
+            "language": "Old High German",
+            "pron": "WOO-o-tahn"
           }
         ],
         "roots": [
@@ -1627,7 +1714,8 @@
             "id": "pgmc-wodaz",
             "form": "*wōdaz",
             "language": "Proto-Germanic",
-            "meaning": "frenzied, inspired (PIE *weh₂t-)"
+            "meaning": "frenzied, inspired (PIE *weh₂t-)",
+            "pron": "WOH-daz"
           }
         ],
         "meaning": "\"master of frenzy / inspiration\"",
@@ -1696,15 +1784,18 @@
           {
             "form": "𒀭𒄑𒉋𒂵𒎌",
             "language": "Sumerian",
-            "translit": "Bilgames"
+            "translit": "Bilgames",
+            "pron": "bil-GAH-mesh"
           },
           {
             "form": "Gilgameš",
-            "language": "Akkadian"
+            "language": "Akkadian",
+            "pron": "GIL-ga-mesh"
           },
           {
             "form": "Gilgamos",
-            "language": "Greek (Aelian)"
+            "language": "Greek (Aelian)",
+            "pron": "GIL-ga-mos"
           }
         ],
         "roots": [],
@@ -1759,7 +1850,8 @@
           {
             "form": "𒂗𒆠𒄭",
             "language": "Sumerian",
-            "translit": "En-ki-du₁₀"
+            "translit": "En-ki-du₁₀",
+            "pron": "EN-kee-doo"
           }
         ],
         "roots": [
@@ -1767,7 +1859,8 @@
             "id": "sum-ki",
             "form": "ki",
             "language": "Sumerian",
-            "meaning": "earth, place"
+            "meaning": "earth, place",
+            "pron": "KEE"
           }
         ],
         "meaning": "\"Enki's creation\"",
@@ -1810,11 +1903,13 @@
         "forms": [
           {
             "form": "Ḫuwawa",
-            "language": "Sumerian"
+            "language": "Sumerian",
+            "pron": "khoo-WAH-wa"
           },
           {
             "form": "Ḫumbaba",
-            "language": "Akkadian"
+            "language": "Akkadian",
+            "pron": "khoom-BAH-ba"
           }
         ],
         "roots": [],
@@ -1878,23 +1973,27 @@
           {
             "form": "Ūta-napišti",
             "language": "Akkadian",
-            "translit": "Utnapishtim"
+            "translit": "Utnapishtim",
+            "pron": "OO-ta-na-PISH-tee"
           },
           {
             "form": "Zi-u-sud-ra",
             "language": "Sumerian",
             "translit": "Ziusudra",
-            "note": "\"life of long days\""
+            "note": "\"life of long days\"",
+            "pron": "zee-oo-SOOD-ra"
           },
           {
             "form": "Atra-ḫasīs",
             "language": "Akkadian",
-            "note": "\"exceedingly wise\""
+            "note": "\"exceedingly wise\"",
+            "pron": "AT-ra-kha-SEES"
           },
           {
             "form": "Ξίσουθρος",
             "language": "Greek (Berossus)",
-            "translit": "Xisouthros"
+            "translit": "Xisouthros",
+            "pron": "ksee-SOO-thros"
           }
         ],
         "roots": [
@@ -1902,7 +2001,8 @@
             "id": "sem-napisht",
             "form": "*napš-",
             "language": "Proto-Semitic",
-            "meaning": "breath, life, soul"
+            "meaning": "breath, life, soul",
+            "pron": "NAPSH"
           }
         ],
         "meaning": "\"he found life\"",
@@ -1980,20 +2080,24 @@
         "forms": [
           {
             "form": "Inanna",
-            "language": "Sumerian"
+            "language": "Sumerian",
+            "pron": "i-NAH-na"
           },
           {
             "form": "Ištar",
-            "language": "Akkadian"
+            "language": "Akkadian",
+            "pron": "ISH-tar"
           },
           {
             "form": "ʿAštart",
-            "language": "Phoenician"
+            "language": "Phoenician",
+            "pron": "ASH-tart"
           },
           {
             "form": "Ἀστάρτη",
             "language": "Ancient Greek",
-            "translit": "Astártē"
+            "translit": "Astártē",
+            "pron": "as-TAR-tay"
           }
         ],
         "roots": [
@@ -2001,13 +2105,16 @@
             "id": "sem-athtar",
             "form": "*ʿAṯtar-",
             "language": "Proto-Semitic",
-            "meaning": "Venus deity (morning/evening star)"
+            "meaning": "Venus deity (morning/evening star)",
+            "translit": "ʿAthtar-",
+            "pron": "ATH-tar"
           },
           {
             "id": "sum-an",
             "form": "an",
             "language": "Sumerian",
-            "meaning": "heaven, sky"
+            "meaning": "heaven, sky",
+            "pron": "AHN"
           }
         ],
         "meaning": "Venus goddess; Inanna = \"lady of heaven\" (probable)",
