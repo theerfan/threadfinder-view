@@ -1,0 +1,1866 @@
+{
+  "version": 1,
+  "id": "mythic-echoes",
+  "name": "Ancient Mythic Echoes",
+  "description": "Cross-cultural exploration of parallel heroes, monsters, motifs, and geographic corridors across ancient mythologies — starting from the Shahnameh, Greek, Norse, and Mesopotamian traditions.",
+  "updatedAt": "2026-12-15T06:05:44.884Z",
+  "graphs": [
+    {
+      "id": "graph-persian",
+      "name": "Persian Mythology (Shahnameh)",
+      "domain": "Mythology",
+      "culture": "Ancient Iran & Greater Khorasan",
+      "region": "Iranian Plateau / Sistan / Alborz",
+      "era": "c. 1500 BCE – 1010 CE (Ferdowsi)",
+      "color": "#2dd4bf",
+      "description": "Heroic epics from Ferdowsi’s Book of Kings (Shahnameh) and Avestan lore: invincible princes, seven-trial champions, mountain-bound tyrants, and cosmic birds.",
+      "center": {
+        "lat": 33.5,
+        "lng": 54
+      },
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "graph-greek",
+      "name": "Greek Mythology",
+      "domain": "Mythology",
+      "culture": "Hellenic / Aegean",
+      "region": "Greece & Anatolia",
+      "era": "c. 1200 BCE – 400 BCE",
+      "color": "#fb7185",
+      "description": "Homeric and Hesiodic mythic cycle of Troy, Mount Olympus, the Twelve Labors, Titans, and Mediterranean transformation myths.",
+      "center": {
+        "lat": 38.5,
+        "lng": 23
+      },
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "graph-norse",
+      "name": "Norse & Germanic Myth",
+      "domain": "Mythology",
+      "culture": "Scandinavian & Rhineland",
+      "region": "Scandinavia / Northern Europe",
+      "era": "c. 200 CE – 1220 CE (Eddas & Nibelungenlied)",
+      "color": "#818cf8",
+      "description": "Dragon-slayers, fate-bound gods, sacred mistletoe, and cosmic trees across the Poetic Edda, Völsunga Saga, and Nibelungenlied.",
+      "center": {
+        "lat": 57.5,
+        "lng": 11.5
+      },
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "graph-mesopotamian",
+      "name": "Mesopotamian Epic",
+      "domain": "Mythology",
+      "culture": "Sumerian & Babylonian",
+      "region": "Tigris–Euphrates / Uruk",
+      "era": "c. 2700 BCE – 1100 BCE",
+      "color": "#f59e0b",
+      "description": "The earliest surviving heroic epics: Gilgamesh of Uruk, the wild companion Enkidu, the Cedar Forest guardian, and the ancient Flood survivor.",
+      "center": {
+        "lat": 31.3,
+        "lng": 45.6
+      },
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "node-esfandiyar",
+      "graphId": "graph-persian",
+      "title": "Esfandiyar",
+      "subtitle": "Ruyin-Tan — The Brazen-Bodied Prince",
+      "aliases": [
+        "Isfandiyar",
+        "Spandadata",
+        "Ruyin-Tan"
+      ],
+      "summary": "Kayanian warrior-prince blessed by Zoroaster with an invulnerable body (\"brazen-bodied\"). Because he closed his eyes while bathing in the sacred waters, his eyes remained his sole vulnerability. Slain by Rostam using a forked tamarisk-wood arrow guided by the Simurgh.",
+      "notes": "Core example of the \"invulnerable hero with one unwashed spot\" motif — closely echoes Achilles (heel) and Siegfried (shoulder blade), plus Baldr via the magic-wood projectile.",
+      "tags": [
+        "invulnerable",
+        "weak-spot",
+        "sacred-plant-weapon",
+        "seven-trials",
+        "prince"
+      ],
+      "region": "Balkh & Sistan, Greater Iran",
+      "era": "Kayanian Mythic Age",
+      "coords": {
+        "lat": 36.75,
+        "lng": 66.9
+      },
+      "x": 360,
+      "y": 190,
+      "sources": [
+        "Ferdowsi, Shahnameh (Rostam and Esfandiyar)",
+        "Avesta (Spəntōδāta)"
+      ],
+      "createdAt": "2026-12-15T00:00:00.000Z",
+      "historicity": {
+        "category": "possible_basis",
+        "probability": 18,
+        "rationale": "Echoes Avestan Spentodata, son of Kavi Vishtaspa, Zoroaster's royal patron. Vishtaspa may have been a real East-Iranian chieftain, but nothing independent attests Esfandiyar himself."
+      },
+      "genealogy": {
+        "parents": [
+          {
+            "name": "Goshtasp",
+            "role": "father",
+            "note": "Avestan Vishtaspa"
+          },
+          {
+            "name": "Katayun",
+            "role": "mother",
+            "note": "Daughter of the Caesar of Rum"
+          }
+        ],
+        "ancestors": [
+          {
+            "name": "Lohrasp",
+            "role": "paternal grandfather"
+          },
+          {
+            "name": "Caesar of Rum",
+            "role": "maternal grandfather"
+          }
+        ],
+        "siblings": [
+          {
+            "name": "Pashutan",
+            "role": "brother"
+          },
+          {
+            "name": "Homay",
+            "role": "sister"
+          },
+          {
+            "name": "Beh-Afarid",
+            "role": "sister"
+          }
+        ],
+        "children": [
+          {
+            "name": "Bahman",
+            "role": "son",
+            "note": "Later identified with Ardashir Deraz-dast (Artaxerxes I)"
+          },
+          {
+            "name": "Mehrnush",
+            "role": "son"
+          },
+          {
+            "name": "Azarnush",
+            "role": "son"
+          },
+          {
+            "name": "Nushazar",
+            "role": "son"
+          }
+        ]
+      }
+    },
+    {
+      "id": "node-rostam",
+      "graphId": "graph-persian",
+      "title": "Rostam",
+      "subtitle": "Champion of Sistan (Haft Khan)",
+      "aliases": [
+        "Rustam",
+        "Tahamtan",
+        "Rostam-e Dastan"
+      ],
+      "summary": "Greatest hero of Iranian epic, son of Zal, rider of Rakhsh. Completed the Seven Labors (Haft Khan), wore the tiger/panther-skin armor Babr-e Bayan, and tragically slew his own unrecognized son Sohrab.",
+      "notes": "Compare his Seven Labors and beast-skin armor with Heracles (Twelve Labors & Nemean Lion pelt) and Gilgamesh’s wilderness trials.",
+      "tags": [
+        "hero-labors",
+        "beast-cloak",
+        "tragic-father",
+        "champion",
+        "slayer"
+      ],
+      "region": "Zabulistan / Sistan, Eastern Iran",
+      "era": "Kayanian Mythic Age",
+      "coords": {
+        "lat": 31,
+        "lng": 61.5
+      },
+      "x": 245,
+      "y": 280,
+      "sources": [
+        "Ferdowsi, Shahnameh",
+        "Sogdian Rustam Fragments (Panjikent murals)"
+      ],
+      "createdAt": "2026-12-15T00:00:00.000Z",
+      "historicity": {
+        "category": "legendary",
+        "probability": 8,
+        "rationale": "No historical record. His cycle comes from Saka (Scythian) traditions of Sistan and is absent from the Avesta; links to a Parthian Suren general or to Gondophares are speculative."
+      },
+      "genealogy": {
+        "parents": [
+          {
+            "name": "Zal",
+            "role": "father"
+          },
+          {
+            "name": "Rudabeh",
+            "role": "mother",
+            "note": "Princess of Kabul"
+          }
+        ],
+        "ancestors": [
+          {
+            "name": "Sam",
+            "role": "paternal grandfather"
+          },
+          {
+            "name": "Nariman",
+            "role": "paternal great-grandfather"
+          },
+          {
+            "name": "Mehrab of Kabul",
+            "role": "maternal grandfather"
+          },
+          {
+            "name": "Sindokht",
+            "role": "maternal grandmother"
+          }
+        ],
+        "spouses": [
+          {
+            "name": "Tahmineh",
+            "role": "wife",
+            "note": "Princess of Samangan"
+          }
+        ],
+        "siblings": [
+          {
+            "name": "Zavareh",
+            "role": "brother"
+          },
+          {
+            "name": "Shaghad",
+            "role": "half-brother",
+            "note": "Son of Zal by a slave woman; engineers Rostam's death"
+          }
+        ],
+        "children": [
+          {
+            "name": "Sohrab",
+            "role": "son",
+            "note": "By Tahmineh; slain unknowingly by Rostam"
+          },
+          {
+            "name": "Faramarz",
+            "role": "son"
+          },
+          {
+            "name": "Banu Goshasp",
+            "role": "daughter"
+          },
+          {
+            "name": "Zarbanu",
+            "role": "daughter",
+            "note": "Later epics"
+          }
+        ],
+        "notes": "Later Persian epics (Borzu-nama, Jahangir-nama) add more descendants such as Borzu (son of Sohrab)."
+      }
+    },
+    {
+      "id": "node-zahhak",
+      "graphId": "graph-persian",
+      "title": "Zahhak",
+      "subtitle": "The Serpent-Shouldered Tyrant",
+      "aliases": [
+        "Azi Dahaka",
+        "Biwarasp",
+        "Dahak"
+      ],
+      "summary": "Usurper king kissed on the shoulders by Ahriman (Iblis), causing two ravenous black serpents to sprout from his shoulders. Defeated by Fereydun and Kaveh the Blacksmith, and chained alive inside Mount Damavand until the end of time.",
+      "notes": "Proto-Indo-European dragon/chaos-tyrant motif: chained beneath a volcanic mountain peak just like Typhon under Mt. Etna.",
+      "tags": [
+        "serpent-monster",
+        "mountain-bound",
+        "chaos-tyrant",
+        "usurper"
+      ],
+      "region": "Mount Damavand, Alborz, Iran",
+      "era": "Pishdadian Mythic Age",
+      "coords": {
+        "lat": 35.95,
+        "lng": 52.11
+      },
+      "x": 425,
+      "y": 345,
+      "sources": [
+        "Ferdowsi, Shahnameh",
+        "Avesta (Aži Dahāka)"
+      ],
+      "createdAt": "2026-12-15T00:00:00.000Z",
+      "historicity": {
+        "category": "mythological",
+        "probability": 2,
+        "rationale": "Originates as the Avestan three-headed dragon Aži Dahāka; the Shahnameh later recasts him as a human (Arab) tyrant. Armenian tradition merged the name with the Median king Astyages, but that is a later conflation."
+      },
+      "genealogy": {
+        "parents": [
+          {
+            "name": "Merdas",
+            "role": "father",
+            "note": "Righteous Arab king, killed at Iblis's urging"
+          }
+        ],
+        "spouses": [
+          {
+            "name": "Shahrnaz",
+            "role": "wife",
+            "note": "Sister (or daughter) of Jamshid; freed by Fereydun"
+          },
+          {
+            "name": "Arnavaz",
+            "role": "wife",
+            "note": "Sister (or daughter) of Jamshid; freed by Fereydun"
+          }
+        ],
+        "notes": "In the Avesta he has no human family; the genealogy is from the Shahnameh."
+      }
+    },
+    {
+      "id": "node-simurgh",
+      "graphId": "graph-persian",
+      "title": "Simurgh",
+      "subtitle": "Immortal Benevolent Bird of Alborz",
+      "aliases": [
+        "Saēna",
+        "Senmurv",
+        "Sīmorgh"
+      ],
+      "summary": "Gigantic, ancient, wise feathered being nesting in the Tree of All Seeds atop Mount Alborz. Raises the abandoned albino infant Zal, heals Rostam’s wounds with its feathers, and reveals the secret tamarisk arrow that can fell Esfandiyar.",
+      "notes": "Bridges wisdom-bird, world-tree guardian, and immortal solar-bird archetypes across Eurasia.",
+      "tags": [
+        "immortal-bird",
+        "world-tree",
+        "healing",
+        "wisdom",
+        "mentor"
+      ],
+      "region": "Mount Alborz, Northern Iran",
+      "era": "Avestan / Classical Persian",
+      "coords": {
+        "lat": 36.4,
+        "lng": 51.4
+      },
+      "x": 220,
+      "y": 145,
+      "sources": [
+        "Shahnameh",
+        "Attar, Conference of the Birds",
+        "Bundahishn"
+      ],
+      "createdAt": "2026-12-15T00:00:00.000Z",
+      "historicity": {
+        "category": "mythological",
+        "probability": 0,
+        "rationale": "A mythical bird (Avestan saēna mərəγō); no historical basis."
+      }
+    },
+    {
+      "id": "node-kay-khosrow",
+      "graphId": "graph-persian",
+      "title": "Kay Khosrow",
+      "subtitle": "The Vanishing Philosopher-King",
+      "aliases": [
+        "Kavi Haosravah",
+        "Chosroes"
+      ],
+      "summary": "Born in exile, raised secretly by shepherds to escape a prophesying grandfather (Afrasiyab), returns to claim the Iranian throne, reigns with justice, and finally ascends into the snowy mountains and vanishes alive rather than dying.",
+      "notes": "Strong parallels to Herodotus’s account of Cyrus the Great, Oedipus’s exposed-royal-infant trope, and King Arthur’s departure to Avalon.",
+      "tags": [
+        "hidden-heir",
+        "shepherd-raised",
+        "vanishing-king",
+        "prophecy"
+      ],
+      "region": "Pars & Turan Borderlands",
+      "era": "Kayanian Mythic Age",
+      "coords": {
+        "lat": 32.6,
+        "lng": 51.7
+      },
+      "x": 340,
+      "y": 410,
+      "sources": [
+        "Shahnameh",
+        "Yasht 19 (Zamyad Yasht)"
+      ],
+      "createdAt": "2026-12-15T00:00:00.000Z",
+      "historicity": {
+        "category": "possible_basis",
+        "probability": 15,
+        "rationale": "Avestan Kavi Haosravah of the Kayanian line. The Kayanians may preserve memories of a pre-Achaemenid East-Iranian dynasty, but no individual is attested; old identifications with Cyrus or Cyaxares are not accepted."
+      },
+      "genealogy": {
+        "parents": [
+          {
+            "name": "Siyavash",
+            "role": "father"
+          },
+          {
+            "name": "Farangis",
+            "role": "mother",
+            "note": "Daughter of Afrasiab"
+          }
+        ],
+        "ancestors": [
+          {
+            "name": "Kay Kavus",
+            "role": "paternal grandfather"
+          },
+          {
+            "name": "Afrasiab",
+            "role": "maternal grandfather",
+            "note": "King of Turan, his father's killer"
+          }
+        ],
+        "siblings": [
+          {
+            "name": "Forud",
+            "role": "half-brother",
+            "note": "Son of Siyavash by Jarireh"
+          }
+        ],
+        "notes": "He leaves no heir; the throne passes to Lohrasp."
+      }
+    },
+    {
+      "id": "node-achilles",
+      "graphId": "graph-greek",
+      "title": "Achilles",
+      "subtitle": "Swift-Footed Hero of Troy",
+      "aliases": [
+        "Akhilleus",
+        "Peleides"
+      ],
+      "summary": "Greatest Greek warrior of the Trojan War. Dipped in the River Styx by his mother Thetis to become invulnerable, except for the heel by which she held him — where Paris’s Apollo-guided arrow fatally struck him.",
+      "notes": "Direct structural mirror of Esfandiyar (closed eyes in sacred bath) and Siegfried (linden leaf in dragon blood). Notice also how a divine guide directs the fatal arrow in both Troy and Sistan!",
+      "tags": [
+        "invulnerable",
+        "weak-spot",
+        "fatal-arrow",
+        "trojan-war",
+        "warrior"
+      ],
+      "region": "Phthia & Troy (Aegean / NW Anatolia)",
+      "era": "c. 1200 BCE (Bronze Age Collapse)",
+      "coords": {
+        "lat": 39.96,
+        "lng": 26.24
+      },
+      "x": 740,
+      "y": 185,
+      "sources": [
+        "Homer, Iliad",
+        "Statius, Achilleid"
+      ],
+      "createdAt": "2026-12-15T00:00:00.000Z",
+      "historicity": {
+        "category": "legendary",
+        "probability": 8,
+        "rationale": "The Trojan War may echo a real Late Bronze Age conflict around Wilusa (Troy), but no evidence points to Achilles as a real person; his parentage is divine."
+      },
+      "genealogy": {
+        "parents": [
+          {
+            "name": "Peleus",
+            "role": "father"
+          },
+          {
+            "name": "Thetis",
+            "role": "mother",
+            "note": "Sea-nymph"
+          }
+        ],
+        "ancestors": [
+          {
+            "name": "Aeacus",
+            "role": "paternal grandfather",
+            "note": "Son of Zeus"
+          },
+          {
+            "name": "Nereus",
+            "role": "maternal grandfather"
+          }
+        ],
+        "spouses": [
+          {
+            "name": "Deidamia",
+            "role": "wife",
+            "note": "Princess of Skyros"
+          }
+        ],
+        "children": [
+          {
+            "name": "Neoptolemus",
+            "role": "son",
+            "note": "Also called Pyrrhus"
+          }
+        ],
+        "notes": "Patroclus is his companion, not kin."
+      }
+    },
+    {
+      "id": "node-heracles",
+      "graphId": "graph-greek",
+      "title": "Heracles",
+      "subtitle": "Hero of the Twelve Labors",
+      "aliases": [
+        "Hercules",
+        "Alcides"
+      ],
+      "summary": "Demigod champion famed for superhuman strength, the impenetrable Nemean Lion pelt, and the Twelve Labors. Haunted by madness and tragic bloodshed of his own children.",
+      "notes": "Strikingly parallel to Rostam: multi-labor hero quest, impenetrable big-cat pelt, club/mace iconography, and tragic filicide.",
+      "tags": [
+        "hero-labors",
+        "beast-cloak",
+        "tragic-father",
+        "demigod",
+        "monster-slayer"
+      ],
+      "region": "Thebes & Peloponnese, Greece",
+      "era": "Mycenaean Mythic Age",
+      "coords": {
+        "lat": 37.8,
+        "lng": 22.7
+      },
+      "x": 845,
+      "y": 280,
+      "sources": [
+        "Pseudo-Apollodorus, Bibliotheca",
+        "Euripides, Heracles"
+      ],
+      "createdAt": "2026-12-15T00:00:00.000Z",
+      "historicity": {
+        "category": "legendary",
+        "probability": 4,
+        "rationale": "A divine hero. Ancient euhemerists (and some modern scholars) imagined a Mycenaean lord of Tiryns behind him, but there is no evidence; the figure is cultic and mythic."
+      },
+      "genealogy": {
+        "parents": [
+          {
+            "name": "Zeus",
+            "role": "father"
+          },
+          {
+            "name": "Alcmene",
+            "role": "mother"
+          },
+          {
+            "name": "Amphitryon",
+            "role": "mortal stepfather"
+          }
+        ],
+        "ancestors": [
+          {
+            "name": "Electryon",
+            "role": "maternal grandfather"
+          },
+          {
+            "name": "Perseus",
+            "role": "great-grandfather",
+            "note": "Via Electryon — Heracles is a Perseid"
+          }
+        ],
+        "spouses": [
+          {
+            "name": "Megara",
+            "role": "first wife"
+          },
+          {
+            "name": "Deianira",
+            "role": "wife"
+          },
+          {
+            "name": "Hebe",
+            "role": "wife on Olympus"
+          },
+          {
+            "name": "Omphale",
+            "role": "consort",
+            "note": "Queen of Lydia"
+          }
+        ],
+        "siblings": [
+          {
+            "name": "Iphicles",
+            "role": "twin half-brother"
+          },
+          {
+            "name": "Athena",
+            "role": "half-sister"
+          },
+          {
+            "name": "Apollo",
+            "role": "half-brother"
+          }
+        ],
+        "children": [
+          {
+            "name": "Hyllus",
+            "role": "son",
+            "note": "By Deianira; ancestor of the Heracleidae"
+          },
+          {
+            "name": "Telephus",
+            "role": "son"
+          },
+          {
+            "name": "Tlepolemus",
+            "role": "son"
+          }
+        ],
+        "notes": "Spartan and Macedonian kings claimed descent from Heracles."
+      }
+    },
+    {
+      "id": "node-typhon",
+      "graphId": "graph-greek",
+      "title": "Typhon",
+      "subtitle": "Serpent-Limbed Storm Giant",
+      "aliases": [
+        "Typhoeus",
+        "Typhaon"
+      ],
+      "summary": "Monstrous chaos-entity with a hundred fire-breathing dragon heads sprouting from his shoulders. Challenged Zeus for cosmic sovereignty and was crushed and imprisoned beneath volcanic Mount Etna.",
+      "notes": "Volcanic mountain imprisonment + shoulder-serpents connects Anatolia (Cilicia/Mount Kasios), Iran (Damavand/Zahhak), and Sicily (Etna).",
+      "tags": [
+        "serpent-monster",
+        "mountain-bound",
+        "chaos-tyrant",
+        "volcano"
+      ],
+      "region": "Mount Etna (Sicily) & Cilicia (Anatolia)",
+      "era": "Archaic Greek / Near Eastern Contact",
+      "coords": {
+        "lat": 37.75,
+        "lng": 14.99
+      },
+      "x": 705,
+      "y": 350,
+      "sources": [
+        "Hesiod, Theogony",
+        "Aeschylus, Prometheus Bound"
+      ],
+      "createdAt": "2026-12-15T00:00:00.000Z",
+      "historicity": {
+        "category": "mythological",
+        "probability": 0,
+        "rationale": "Monster of Greek myth, modelled partly on Hurrian-Hittite storm-dragon myths."
+      },
+      "genealogy": {
+        "parents": [
+          {
+            "name": "Gaia",
+            "role": "mother"
+          },
+          {
+            "name": "Tartarus",
+            "role": "father"
+          }
+        ],
+        "spouses": [
+          {
+            "name": "Echidna",
+            "role": "mate"
+          }
+        ],
+        "children": [
+          {
+            "name": "Cerberus",
+            "role": "offspring"
+          },
+          {
+            "name": "Orthrus",
+            "role": "offspring"
+          },
+          {
+            "name": "Lernaean Hydra",
+            "role": "offspring"
+          },
+          {
+            "name": "Chimera",
+            "role": "offspring"
+          }
+        ]
+      }
+    },
+    {
+      "id": "node-prometheus",
+      "graphId": "graph-greek",
+      "title": "Prometheus",
+      "subtitle": "The Bound Fire-Bringer",
+      "aliases": [
+        "Forethought"
+      ],
+      "summary": "Trickster Titan who stole sacred fire from Olympus to uplift humanity. Punished by Zeus by being chained to a peak in the Caucasus Mountains where an eagle daily devours his regenerating liver.",
+      "notes": "Caucasus mountain-binding overlaps geographically with the Iranian/Georgian Amirani legend and structurally with Loki’s binding.",
+      "tags": [
+        "trickster",
+        "mountain-bound",
+        "fire-bringer",
+        "punishment",
+        "caucasus"
+      ],
+      "region": "Caucasus Mountains / Greece",
+      "era": "Archaic Greek",
+      "coords": {
+        "lat": 42.7,
+        "lng": 44.5
+      },
+      "x": 865,
+      "y": 410,
+      "sources": [
+        "Hesiod, Theogony",
+        "Aeschylus, Prometheus Bound"
+      ],
+      "createdAt": "2026-12-15T00:00:00.000Z",
+      "historicity": {
+        "category": "mythological",
+        "probability": 0,
+        "rationale": "A Titan."
+      },
+      "genealogy": {
+        "parents": [
+          {
+            "name": "Iapetus",
+            "role": "father"
+          },
+          {
+            "name": "Clymene",
+            "role": "mother",
+            "note": "Themis or Asia in other versions"
+          }
+        ],
+        "siblings": [
+          {
+            "name": "Atlas",
+            "role": "brother"
+          },
+          {
+            "name": "Epimetheus",
+            "role": "brother"
+          },
+          {
+            "name": "Menoetius",
+            "role": "brother"
+          }
+        ],
+        "spouses": [
+          {
+            "name": "Hesione",
+            "role": "wife",
+            "note": "Pronoia in some versions"
+          }
+        ],
+        "children": [
+          {
+            "name": "Deucalion",
+            "role": "son",
+            "note": "Survivor of the Greek flood"
+          }
+        ]
+      }
+    },
+    {
+      "id": "node-phoenix",
+      "graphId": "graph-greek",
+      "title": "Phoenix",
+      "subtitle": "Solar Bird of Rebirth",
+      "aliases": [
+        "Phoinix",
+        "Bennu (Egyptian root)"
+      ],
+      "summary": "Long-lived radiant bird associated with the sun, spice groves of Arabia/East, and cyclical regeneration from its own ashes every 500 years.",
+      "notes": "Herodotus explicitly links the Greek Phoenix to Heliopolis in Egypt (Bennu), while Persian tradition conflates/parallels it with Simurgh and Huma.",
+      "tags": [
+        "immortal-bird",
+        "solar",
+        "rebirth",
+        "healing"
+      ],
+      "region": "Heliopolis / Eastern Mediterranean",
+      "era": "Classical Antiquity",
+      "coords": {
+        "lat": 30.13,
+        "lng": 31.3
+      },
+      "x": 685,
+      "y": 105,
+      "sources": [
+        "Herodotus, Histories II.73",
+        "Ovid, Metamorphoses"
+      ],
+      "createdAt": "2026-12-15T00:00:00.000Z",
+      "historicity": {
+        "category": "mythological",
+        "probability": 0,
+        "rationale": "A mythical bird."
+      }
+    },
+    {
+      "id": "node-siegfried",
+      "graphId": "graph-norse",
+      "title": "Siegfried",
+      "subtitle": "Dragon-Slayer of the Nibelungen",
+      "aliases": [
+        "Sigurd",
+        "Sigurðr Fáfnisbani"
+      ],
+      "summary": "Germanic/Norse hero who slays the dragon Fafnir and bathes in its blood to gain impenetrable horned skin. A single linden leaf lands between his shoulder blades, leaving one lethal spot exploited by Hagen’s spear.",
+      "notes": "Third pillar of the Eurasian \"bath-of-invulnerability + missed spot\" triad alongside Esfandiyar and Achilles!",
+      "tags": [
+        "invulnerable",
+        "weak-spot",
+        "dragon-slayer",
+        "betrayal"
+      ],
+      "region": "Rhineland / Worms, Germany",
+      "era": "Migration Period (5th c. CE) / 1200 CE",
+      "coords": {
+        "lat": 49.63,
+        "lng": 8.36
+      },
+      "x": 710,
+      "y": 615,
+      "sources": [
+        "Nibelungenlied",
+        "Völsunga Saga"
+      ],
+      "createdAt": "2026-12-15T00:00:00.000Z",
+      "historicity": {
+        "category": "possible_basis",
+        "probability": 12,
+        "rationale": "The Burgundian fall (437 CE, King Gundahar = Gunther) is historical, but Siegfried is not attested; proposed models such as the Merovingian Sigebert I or Arminius are debated."
+      },
+      "genealogy": {
+        "parents": [
+          {
+            "name": "Sigmund",
+            "role": "father",
+            "note": "Siegmund in the Nibelungenlied"
+          },
+          {
+            "name": "Hjördís",
+            "role": "mother",
+            "note": "Sieglinde in the Nibelungenlied"
+          }
+        ],
+        "ancestors": [
+          {
+            "name": "Völsung",
+            "role": "paternal grandfather"
+          }
+        ],
+        "spouses": [
+          {
+            "name": "Gudrun",
+            "role": "wife",
+            "note": "Kriemhild in the Nibelungenlied"
+          },
+          {
+            "name": "Brynhild",
+            "role": "betrothed",
+            "note": "Mother of Aslaug in the Ragnars saga"
+          }
+        ],
+        "siblings": [
+          {
+            "name": "Sinfjötli",
+            "role": "half-brother"
+          },
+          {
+            "name": "Helgi Hundingsbane",
+            "role": "half-brother"
+          }
+        ],
+        "children": [
+          {
+            "name": "Sigmund",
+            "role": "son",
+            "note": "By Gudrun"
+          },
+          {
+            "name": "Svanhild",
+            "role": "daughter",
+            "note": "By Gudrun"
+          },
+          {
+            "name": "Aslaug",
+            "role": "daughter",
+            "note": "By Brynhild, Norse tradition"
+          }
+        ]
+      }
+    },
+    {
+      "id": "node-baldr",
+      "graphId": "graph-norse",
+      "title": "Baldr",
+      "subtitle": "The Shining God Slain by Mistletoe",
+      "aliases": [
+        "Balder",
+        "Baldur"
+      ],
+      "summary": "Radiant Norse god whose mother Frigg makes every object in creation swear not to harm him — overlooking only the humble mistletoe plant. Loki fashions a mistletoe dart and guides blind Höðr’s hand to kill him.",
+      "notes": "Astonishing parallel to Esfandiyar: invulnerable to all conventional weapons, killed only by a specific sacred plant projectile guided by a trickster/mentor figure.",
+      "tags": [
+        "invulnerable",
+        "sacred-plant-weapon",
+        "guided-shot",
+        "radiant-prince"
+      ],
+      "region": "Scandinavia / Uppsala",
+      "era": "Viking Age / Prose Edda",
+      "coords": {
+        "lat": 59.86,
+        "lng": 17.63
+      },
+      "x": 845,
+      "y": 575,
+      "sources": [
+        "Snorri Sturluson, Prose Edda",
+        "Gesta Danorum"
+      ],
+      "createdAt": "2026-12-15T00:00:00.000Z",
+      "historicity": {
+        "category": "mythological",
+        "probability": 0,
+        "rationale": "A god."
+      },
+      "genealogy": {
+        "parents": [
+          {
+            "name": "Odin",
+            "role": "father",
+            "nodeId": "node-odin"
+          },
+          {
+            "name": "Frigg",
+            "role": "mother"
+          }
+        ],
+        "spouses": [
+          {
+            "name": "Nanna",
+            "role": "wife"
+          }
+        ],
+        "siblings": [
+          {
+            "name": "Höðr",
+            "role": "brother",
+            "note": "His unwitting killer"
+          },
+          {
+            "name": "Hermóðr",
+            "role": "brother"
+          },
+          {
+            "name": "Thor",
+            "role": "half-brother"
+          },
+          {
+            "name": "Váli",
+            "role": "half-brother",
+            "note": "Born to avenge him"
+          }
+        ],
+        "children": [
+          {
+            "name": "Forseti",
+            "role": "son"
+          }
+        ]
+      }
+    },
+    {
+      "id": "node-loki",
+      "graphId": "graph-norse",
+      "title": "Loki",
+      "subtitle": "Shape-Shifting Trickster Bound in Stone",
+      "aliases": [
+        "Loptr",
+        "Hveðrungr"
+      ],
+      "summary": "Cunning, ambivalent trickster of Asgard who orchestrates Baldr’s death and is ultimately bound to three sharp boulders in a cavern beneath a venom-dripping serpent until Ragnarök.",
+      "notes": "Bound in a subterranean mountain cavern with a serpent dripping venom — echoes both Prometheus (eternal torment) and Zahhak (serpents + chained until apocalypse).",
+      "tags": [
+        "trickster",
+        "mountain-bound",
+        "serpent-monster",
+        "apocalypse"
+      ],
+      "region": "Iceland / Western Norway",
+      "era": "Viking Age / Eddas",
+      "coords": {
+        "lat": 63.4,
+        "lng": 10.4
+      },
+      "x": 915,
+      "y": 675,
+      "sources": [
+        "Poetic Edda (Lokasenna)",
+        "Prose Edda"
+      ],
+      "createdAt": "2026-12-15T00:00:00.000Z",
+      "historicity": {
+        "category": "mythological",
+        "probability": 0,
+        "rationale": "A god / jötunn."
+      },
+      "genealogy": {
+        "parents": [
+          {
+            "name": "Fárbauti",
+            "role": "father"
+          },
+          {
+            "name": "Laufey",
+            "role": "mother",
+            "note": "Also called Nál"
+          }
+        ],
+        "siblings": [
+          {
+            "name": "Helblindi",
+            "role": "brother"
+          },
+          {
+            "name": "Býleistr",
+            "role": "brother"
+          }
+        ],
+        "spouses": [
+          {
+            "name": "Sigyn",
+            "role": "wife"
+          },
+          {
+            "name": "Angrboða",
+            "role": "giantess consort"
+          }
+        ],
+        "children": [
+          {
+            "name": "Fenrir",
+            "role": "son",
+            "note": "By Angrboða"
+          },
+          {
+            "name": "Jörmungandr",
+            "role": "son",
+            "note": "By Angrboða"
+          },
+          {
+            "name": "Hel",
+            "role": "daughter",
+            "note": "By Angrboða"
+          },
+          {
+            "name": "Narfi",
+            "role": "son",
+            "note": "By Sigyn"
+          },
+          {
+            "name": "Váli",
+            "role": "son",
+            "note": "By Sigyn"
+          },
+          {
+            "name": "Sleipnir",
+            "role": "offspring",
+            "note": "Loki as mare, with Svaðilfari"
+          }
+        ],
+        "notes": "Called Odin's blood-brother in the Lokasenna."
+      }
+    },
+    {
+      "id": "node-fafnir",
+      "graphId": "graph-norse",
+      "title": "Fafnir",
+      "subtitle": "Curse-Transformed Dragon of Gnitaheath",
+      "aliases": [
+        "Fáfnir"
+      ],
+      "summary": "Dwarf corrupted by cursed gold who transforms into a venomous dragon hoarding treasure until slain from below by Sigurd/Siegfried.",
+      "notes": "Part of the broader Indo-European dragon-slayer complex (Chaoskampf).",
+      "tags": [
+        "dragon",
+        "serpent-monster",
+        "cursed-treasure"
+      ],
+      "region": "Gnitaheath / Northern Germany",
+      "era": "Völsunga Saga",
+      "coords": {
+        "lat": 52.3,
+        "lng": 9.7
+      },
+      "x": 645,
+      "y": 720,
+      "sources": [
+        "Poetic Edda (Fáfnismál)",
+        "Völsunga Saga"
+      ],
+      "createdAt": "2026-12-15T00:00:00.000Z",
+      "historicity": {
+        "category": "mythological",
+        "probability": 0,
+        "rationale": "A man turned dragon in saga literature."
+      },
+      "genealogy": {
+        "parents": [
+          {
+            "name": "Hreidmar",
+            "role": "father"
+          }
+        ],
+        "siblings": [
+          {
+            "name": "Regin",
+            "role": "brother",
+            "note": "Siegfried's foster-father"
+          },
+          {
+            "name": "Ótr",
+            "role": "brother"
+          }
+        ]
+      }
+    },
+    {
+      "id": "node-odin",
+      "graphId": "graph-norse",
+      "title": "Odin",
+      "subtitle": "One-Eyed Seeker on Yggdrasil",
+      "aliases": [
+        "Óðinn",
+        "Wotan",
+        "Woden"
+      ],
+      "summary": "Allfather who hangs himself from the World Tree Yggdrasil for nine nights to win the runes, accompanied by ravens Huginn and Muninn.",
+      "notes": "World-tree wisdom bird/sacrifice cluster; compare bird-and-cosmic-tree motif with Simurgh on the Tree of All Seeds.",
+      "tags": [
+        "world-tree",
+        "wisdom",
+        "birds",
+        "sacrifice"
+      ],
+      "region": "Gamla Uppsala, Sweden",
+      "era": "Germanic Iron Age – Viking Age",
+      "coords": {
+        "lat": 59.9,
+        "lng": 17.6
+      },
+      "x": 810,
+      "y": 745,
+      "sources": [
+        "Poetic Edda (Hávamál)",
+        "Prose Edda"
+      ],
+      "createdAt": "2026-12-15T00:00:00.000Z",
+      "historicity": {
+        "category": "mythological",
+        "probability": 0,
+        "rationale": "A god. Snorri euhemerised him as a migrating king from Asia, but that is medieval invention."
+      },
+      "genealogy": {
+        "parents": [
+          {
+            "name": "Borr",
+            "role": "father"
+          },
+          {
+            "name": "Bestla",
+            "role": "mother",
+            "note": "Giantess"
+          }
+        ],
+        "ancestors": [
+          {
+            "name": "Búri",
+            "role": "paternal grandfather"
+          }
+        ],
+        "siblings": [
+          {
+            "name": "Vili",
+            "role": "brother"
+          },
+          {
+            "name": "Vé",
+            "role": "brother"
+          }
+        ],
+        "spouses": [
+          {
+            "name": "Frigg",
+            "role": "wife"
+          },
+          {
+            "name": "Jörð",
+            "role": "consort"
+          },
+          {
+            "name": "Rindr",
+            "role": "consort"
+          },
+          {
+            "name": "Gunnlöð",
+            "role": "consort"
+          }
+        ],
+        "children": [
+          {
+            "name": "Baldr",
+            "role": "son",
+            "note": "By Frigg",
+            "nodeId": "node-baldr"
+          },
+          {
+            "name": "Höðr",
+            "role": "son"
+          },
+          {
+            "name": "Hermóðr",
+            "role": "son"
+          },
+          {
+            "name": "Thor",
+            "role": "son",
+            "note": "By Jörð"
+          },
+          {
+            "name": "Váli",
+            "role": "son",
+            "note": "By Rindr"
+          },
+          {
+            "name": "Víðarr",
+            "role": "son",
+            "note": "By Gríðr"
+          },
+          {
+            "name": "Heimdall",
+            "role": "son",
+            "note": "Some sources"
+          }
+        ]
+      }
+    },
+    {
+      "id": "node-gilgamesh",
+      "graphId": "graph-mesopotamian",
+      "title": "Gilgamesh",
+      "subtitle": "Two-Thirds Divine King of Uruk",
+      "aliases": [
+        "Bilgames",
+        "Gilgameš"
+      ],
+      "summary": "Legendary king of Uruk who wrestles lions bare-handed, journeys with Enkidu to slay Humbaba, and quests across the Waters of Death for the plant of eternal youth after losing his companion.",
+      "notes": "Archetypal blueprint for Near Eastern & Mediterranean hero epics — strongly informs Heracles (lion-wrestling, underworld/edge-of-world journey) and Achilles (grief for Patroclus/Enkidu).",
+      "tags": [
+        "hero-labors",
+        "lion-slayer",
+        "immortality-quest",
+        "tragic-companion",
+        "demigod"
+      ],
+      "region": "Uruk, Southern Mesopotamia (Iraq)",
+      "era": "c. 2700 BCE (Text c. 2100–1200 BCE)",
+      "coords": {
+        "lat": 31.32,
+        "lng": 45.64
+      },
+      "x": 240,
+      "y": 620,
+      "sources": [
+        "Standard Babylonian Epic of Gilgamesh"
+      ],
+      "createdAt": "2026-12-15T00:00:00.000Z",
+      "historicity": {
+        "category": "probably_historical",
+        "probability": 60,
+        "rationale": "Probably a real king of Uruk c. 2700 BCE: the Sumerian King List names him and his rival Enmebaragesi of Kish is attested in inscriptions, but nothing contemporary names Gilgamesh himself."
+      },
+      "genealogy": {
+        "parents": [
+          {
+            "name": "Lugalbanda",
+            "role": "father",
+            "note": "Earlier king of Uruk, later deified; the King List says a lillu-spirit"
+          },
+          {
+            "name": "Ninsun",
+            "role": "mother",
+            "note": "Goddess, \"Lady Wild Cow\""
+          }
+        ],
+        "children": [
+          {
+            "name": "Ur-Nungal",
+            "role": "son",
+            "note": "Successor on the Sumerian King List"
+          }
+        ],
+        "notes": "\"Two-thirds god, one-third man\" in the epic."
+      }
+    },
+    {
+      "id": "node-enkidu",
+      "graphId": "graph-mesopotamian",
+      "title": "Enkidu",
+      "subtitle": "Wild Companion Forged from Clay",
+      "aliases": [
+        "Enkidu of the Steppe"
+      ],
+      "summary": "Wild man created from clay by Aruru to rival Gilgamesh, civilized in the steppe, becomes Gilgamesh’s sworn brother, and dies by divine decree — triggering Gilgamesh’s existential quest.",
+      "notes": "Compare the hero-and-doomed-companion bond with Achilles & Patroclus.",
+      "tags": [
+        "wild-man",
+        "tragic-companion",
+        "clay-creation"
+      ],
+      "region": "Mesopotamian Steppe",
+      "era": "c. 2100 BCE",
+      "coords": {
+        "lat": 32.5,
+        "lng": 44.4
+      },
+      "x": 150,
+      "y": 715,
+      "sources": [
+        "Epic of Gilgamesh, Tablets I–VIII"
+      ],
+      "createdAt": "2026-12-15T00:00:00.000Z",
+      "historicity": {
+        "category": "legendary",
+        "probability": 2,
+        "rationale": "A literary creation of the epic, made from clay by the goddess Aruru."
+      },
+      "genealogy": {
+        "parents": [
+          {
+            "name": "Aruru",
+            "role": "creator",
+            "note": "Mother goddess who formed him from clay"
+          }
+        ],
+        "notes": "Gilgamesh's friend and companion; Ninsun adopts him in some versions."
+      }
+    },
+    {
+      "id": "node-humbaba",
+      "graphId": "graph-mesopotamian",
+      "title": "Humbaba",
+      "subtitle": "Guardian Monster of the Cedar Forest",
+      "aliases": [
+        "Huwawa"
+      ],
+      "summary": "Terrifying guardian appointed by Enlil to protect the sacred Cedar Forest of Lebanon, possessing seven auras of terror; slain by Gilgamesh and Enkidu.",
+      "notes": "Parallels monstrous wilderness guardians in Rostam’s Haft Khan (Div-e Sepid) and Greek Gorgon/Typhon iconography.",
+      "tags": [
+        "forest-monster",
+        "guardian",
+        "seven-auras"
+      ],
+      "region": "Cedar Forest (Mount Lebanon / Amanus)",
+      "era": "c. 2100 BCE",
+      "coords": {
+        "lat": 34.24,
+        "lng": 36.05
+      },
+      "x": 345,
+      "y": 735,
+      "sources": [
+        "Epic of Gilgamesh, Tablet V"
+      ],
+      "createdAt": "2026-12-15T00:00:00.000Z",
+      "historicity": {
+        "category": "mythological",
+        "probability": 0,
+        "rationale": "A monster guarding the Cedar Forest."
+      }
+    },
+    {
+      "id": "node-utnapishtim",
+      "graphId": "graph-mesopotamian",
+      "title": "Utnapishtim",
+      "subtitle": "The Faraway Flood Survivor",
+      "aliases": [
+        "Ziusudra",
+        "Atrahasis",
+        "Noah parallel"
+      ],
+      "summary": "Sage of Shuruppak warned by Ea to build a great ark before the Deluge. Granted immortality at the Mouth of the Rivers, where Gilgamesh seeks him out.",
+      "notes": "Direct ancestor of the Noah / Deucalion / Manu flood traditions across Eurasia.",
+      "tags": [
+        "flood-survivor",
+        "immortal-sage",
+        "ark"
+      ],
+      "region": "Shuruppak / Mouth of the Rivers (Persian Gulf)",
+      "era": "c. 2600 BCE",
+      "coords": {
+        "lat": 31.78,
+        "lng": 45.5
+      },
+      "x": 410,
+      "y": 615,
+      "sources": [
+        "Epic of Gilgamesh, Tablet XI",
+        "Atrahasis Epic"
+      ],
+      "createdAt": "2026-12-15T00:00:00.000Z",
+      "historicity": {
+        "category": "possible_basis",
+        "probability": 10,
+        "rationale": "Ziusudra appears as a king of Shuruppak in some King List versions, and flood layers at Shuruppak (c. 2900 BCE) exist, but the flood hero is legend."
+      },
+      "genealogy": {
+        "parents": [
+          {
+            "name": "Ubara-Tutu",
+            "role": "father",
+            "note": "King of Shuruppak"
+          }
+        ],
+        "spouses": [
+          {
+            "name": "His wife",
+            "role": "wife",
+            "note": "Unnamed; granted immortality with him"
+          }
+        ]
+      }
+    },
+    {
+      "id": "node-ishtar",
+      "graphId": "graph-mesopotamian",
+      "title": "Ishtar",
+      "subtitle": "Queen of Heaven & Descent to Kur",
+      "aliases": [
+        "Inanna",
+        "Astarte",
+        "Aphrodite parallel"
+      ],
+      "summary": "Mesopotamian goddess of love, fertility, and war. Scorned by Gilgamesh, unleashes the Bull of Heaven; famed for her descent through seven gates into the Underworld.",
+      "notes": "Direct historical cultural diffusion path: Sumerian Inanna → Akkadian Ishtar → Phoenician Astarte → Greek Aphrodite (via Cyprus).",
+      "tags": [
+        "goddess",
+        "underworld-descent",
+        "love-and-war",
+        "seven-gates"
+      ],
+      "region": "Uruk & Babylon, Mesopotamia",
+      "era": "c. 3500 BCE – 500 BCE",
+      "coords": {
+        "lat": 32.54,
+        "lng": 44.42
+      },
+      "x": 270,
+      "y": 525,
+      "sources": [
+        "Inanna’s Descent to the Underworld",
+        "Epic of Gilgamesh, Tablet VI"
+      ],
+      "createdAt": "2026-12-15T00:00:00.000Z",
+      "historicity": {
+        "category": "mythological",
+        "probability": 0,
+        "rationale": "Goddess (Ishtar = Sumerian Inanna — a same-figure case)."
+      },
+      "genealogy": {
+        "parents": [
+          {
+            "name": "Sin",
+            "role": "father",
+            "note": "Nanna; Anu in other traditions"
+          },
+          {
+            "name": "Ningal",
+            "role": "mother"
+          }
+        ],
+        "siblings": [
+          {
+            "name": "Shamash",
+            "role": "twin brother",
+            "note": "Utu"
+          },
+          {
+            "name": "Ereshkigal",
+            "role": "sister"
+          }
+        ],
+        "spouses": [
+          {
+            "name": "Tammuz",
+            "role": "consort",
+            "note": "Dumuzi"
+          }
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-p-1",
+      "sourceId": "node-rostam",
+      "targetId": "node-esfandiyar",
+      "relation": "Tragic duel & slayer",
+      "kind": "structural",
+      "why": "Rostam is forced to fight the invincible prince Esfandiyar in Sistan and kills him only by shooting a forked tamarisk arrow into his eyes.",
+      "where": "Sistan, Eastern Iran (Shahnameh)",
+      "confidence": 100,
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "edge-p-2",
+      "sourceId": "node-simurgh",
+      "targetId": "node-rostam",
+      "relation": "Protector & reveals weak-spot secret",
+      "kind": "structural",
+      "why": "Simurgh raised Rostam’s father Zal, heals Rostam’s wounds, and reveals that Esfandiyar can only be felled by a tamarisk branch aimed at his eyes.",
+      "where": "Mount Alborz → Sistan",
+      "confidence": 100,
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "edge-p-3",
+      "sourceId": "node-kay-khosrow",
+      "targetId": "node-rostam",
+      "relation": "Sovereign & champion",
+      "kind": "structural",
+      "why": "Rostam serves as the supreme champion securing Kay Khosrow’s throne against Afrasiyab of Turan.",
+      "where": "Iran–Turan frontier",
+      "confidence": 100,
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "edge-p-4",
+      "sourceId": "node-zahhak",
+      "targetId": "node-simurgh",
+      "relation": "Chaos vs. Cosmic Order in Alborz",
+      "kind": "geographic",
+      "why": "Both inhabit opposite poles of the sacred Alborz range: Simurgh nests on its luminous peak while Zahhak is chained beneath volcanic Mount Damavand.",
+      "where": "Alborz Mountains, Northern Iran",
+      "confidence": 90,
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "edge-g-1",
+      "sourceId": "node-heracles",
+      "targetId": "node-prometheus",
+      "relation": "Liberator on the Caucasus",
+      "kind": "structural",
+      "why": "During his travels, Heracles shoots the tormenting eagle and breaks Prometheus’s chains on the Caucasus peak.",
+      "where": "Caucasus Mountains",
+      "confidence": 100,
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "edge-g-2",
+      "sourceId": "node-typhon",
+      "targetId": "node-prometheus",
+      "relation": "Fellow rebels bound beneath peaks",
+      "kind": "structural",
+      "why": "Aeschylus’s Prometheus explicitly laments his brother-in-suffering Typhon crushed beneath Mount Etna.",
+      "where": "Caucasus & Sicily",
+      "confidence": 95,
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "edge-g-3",
+      "sourceId": "node-achilles",
+      "targetId": "node-heracles",
+      "relation": "Heroic lineage & Trojan precedent",
+      "kind": "structural",
+      "why": "Achilles’s father Peleus fought alongside Heracles in the first sack of Troy; both represent the pinnacle of Greek heroic kleos.",
+      "where": "Aegean & Troy",
+      "confidence": 95,
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "edge-n-1",
+      "sourceId": "node-siegfried",
+      "targetId": "node-fafnir",
+      "relation": "Dragon-slayer (blood gives invulnerability)",
+      "kind": "structural",
+      "why": "Siegfried slays Fafnir and bathes in the dragon’s blood, gaining invulnerable skin except where a linden leaf sticks to his back.",
+      "where": "Gnitaheath / Rhineland",
+      "confidence": 100,
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "edge-n-2",
+      "sourceId": "node-loki",
+      "targetId": "node-baldr",
+      "relation": "Architect of the mistletoe killing",
+      "kind": "structural",
+      "why": "Loki discovers mistletoe was skipped in Frigg’s oath and hands a mistletoe dart to blind Höðr to slay Baldr.",
+      "where": "Asgard (Prose Edda)",
+      "confidence": 100,
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "edge-n-3",
+      "sourceId": "node-odin",
+      "targetId": "node-baldr",
+      "relation": "Father & mourned radiant son",
+      "kind": "structural",
+      "why": "Odin whispers a final secret into dead Baldr’s ear on the funeral pyre, foreshadowing Ragnarök and rebirth.",
+      "where": "Asgard",
+      "confidence": 100,
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "edge-m-1",
+      "sourceId": "node-gilgamesh",
+      "targetId": "node-enkidu",
+      "relation": "Sworn brothers & tragic loss",
+      "kind": "structural",
+      "why": "Enkidu shifts from Gilgamesh’s rival to his dearest companion; Enkidu’s death drives Gilgamesh to seek immortality.",
+      "where": "Uruk, Sumer",
+      "confidence": 100,
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "edge-m-2",
+      "sourceId": "node-gilgamesh",
+      "targetId": "node-humbaba",
+      "relation": "Slayer in the Cedar Forest",
+      "kind": "structural",
+      "why": "Gilgamesh and Enkidu march west to the Cedar Forest and decapitate its terrifying guardian Humbaba.",
+      "where": "Uruk → Mount Lebanon",
+      "confidence": 100,
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "edge-m-3",
+      "sourceId": "node-gilgamesh",
+      "targetId": "node-utnapishtim",
+      "relation": "Seeker & immortal flood sage",
+      "kind": "structural",
+      "why": "Gilgamesh crosses the Waters of Death to ask Utnapishtim how he achieved eternal life.",
+      "where": "Mouth of the Rivers",
+      "confidence": 100,
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "edge-m-4",
+      "sourceId": "node-ishtar",
+      "targetId": "node-gilgamesh",
+      "relation": "Scorned goddess & Bull of Heaven",
+      "kind": "structural",
+      "why": "After Gilgamesh rejects Ishtar’s marriage proposal, she unleashes the Bull of Heaven on Uruk.",
+      "where": "Uruk",
+      "confidence": 100,
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "bridge-esfandiyar-achilles",
+      "sourceId": "node-esfandiyar",
+      "targetId": "node-achilles",
+      "relation": "Invulnerable warrior with one missed spot",
+      "kind": "parallel",
+      "why": "Both heroes undergo a magical immersion granting an impenetrable body yet miss one tiny spot (Esfandiyar’s closed eyes in Zoroaster’s pool; Achilles’s heel in the River Styx) and both fall to a divinely guided arrow aimed at that exact point.",
+      "where": "Indo-Iranian ↔ Anatolian–Aegean epic corridor (c. 1200–500 BCE)",
+      "confidence": 96,
+      "curatedBy": "seed",
+      "notes": "Classic comparative Indo-European epic motif (ATU / Stith Thompson Z311: Achilles heel).",
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "bridge-rostam-heracles",
+      "sourceId": "node-rostam",
+      "targetId": "node-heracles",
+      "relation": "Multi-labor hero in impenetrable beast pelt",
+      "kind": "parallel",
+      "why": "Rostam’s Seven Labors (Haft Khan) and tiger/panther-skin cloak (Babr-e Bayan) mirror Heracles’s Twelve Labors and Nemean Lion pelt; both are club/mace-wielding strongmen marked by tragic filicide.",
+      "where": "Achaemenid & Hellenistic Silk Road / Bactrian–Greek contact zone",
+      "confidence": 92,
+      "curatedBy": "seed",
+      "notes": "In Gandhara and Sogdiana, Heracles and Rostam iconography literally blended on coins and murals.",
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "bridge-zahhak-typhon",
+      "sourceId": "node-zahhak",
+      "targetId": "node-typhon",
+      "relation": "Serpent-shouldered chaos figure bound in volcano",
+      "kind": "parallel",
+      "why": "Zahhak has serpents sprouting from his shoulders and is chained inside volcanic Mount Damavand; Typhon has dragon heads rising from his shoulders and is imprisoned beneath volcanic Mount Etna.",
+      "where": "Iranian Alborz ↔ Anatolian Cilicia ↔ Sicilian Etna",
+      "confidence": 89,
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "bridge-simurgh-phoenix",
+      "sourceId": "node-simurgh",
+      "targetId": "node-phoenix",
+      "relation": "Immortal radiant bird of healing & rebirth",
+      "kind": "influence",
+      "why": "Both represent a solitary, millennia-old radiant sky-bird tied to healing, cosmic renewal, and sacred Eastern groves; later Persian and Arabic translations directly equated Phoenix with Simurgh/Anqa.",
+      "where": "Persia ↔ Levant ↔ Egypt (Heliopolis) ↔ Greece",
+      "confidence": 88,
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T00:00:00.000Z"
+    }
+  ],
+  "archetypes": [
+    {
+      "id": "arch-invulnerable-hero-with-one",
+      "name": "Invulnerable Hero with One Weak Spot",
+      "description": "Champions granted near-impenetrable bodies or divine armor who fall through a single hidden vulnerability.",
+      "color": "#f59e0b",
+      "nodeIds": [
+        "node-esfandiyar",
+        "node-simurgh",
+        "node-achilles",
+        "node-siegfried",
+        "node-baldr",
+        "node-loki",
+        "node-fafnir"
+      ],
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T06:05:44.883Z"
+    },
+    {
+      "id": "arch-mountain-rock-bound-prison",
+      "name": "Mountain & Rock-Bound Prisoner",
+      "description": "Rebels, tricksters, or chaos tyrants chained inside or beneath mountain peaks and caverns until the end of time.",
+      "color": "#fb7185",
+      "nodeIds": [
+        "node-zahhak",
+        "node-typhon",
+        "node-prometheus",
+        "node-baldr",
+        "node-loki"
+      ],
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T06:05:44.883Z"
+    },
+    {
+      "id": "arch-multi-labor-monster-slayin",
+      "name": "Multi-Labor Monster-Slaying Champion",
+      "description": "Towering strongmen defined by canonical trials, beast-skin iconography, and slaying primordial wilderness guardians.",
+      "color": "#38bdf8",
+      "nodeIds": [
+        "node-esfandiyar",
+        "node-rostam",
+        "node-simurgh",
+        "node-heracles",
+        "node-siegfried",
+        "node-gilgamesh",
+        "node-enkidu",
+        "node-humbaba",
+        "node-utnapishtim",
+        "node-ishtar"
+      ],
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T06:05:44.883Z"
+    },
+    {
+      "id": "arch-serpent-dragon-chaos-force",
+      "name": "Serpent & Dragon Chaos Force",
+      "description": "Serpent-shouldered tyrants, hoard-guarding dragons, and storm-serpents opposing cosmic order (Chaoskampf).",
+      "color": "#34d399",
+      "nodeIds": [
+        "node-zahhak",
+        "node-typhon",
+        "node-siegfried",
+        "node-loki",
+        "node-fafnir"
+      ],
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T06:05:44.883Z"
+    },
+    {
+      "id": "arch-sacred-plant-guided-fatal-",
+      "name": "Sacred-Plant & Guided Fatal Shot",
+      "description": "Unkillable figures undone specifically by a humble sacred plant projectile guided by a knowing mentor or trickster.",
+      "color": "#c084fc",
+      "nodeIds": [
+        "node-esfandiyar",
+        "node-simurgh",
+        "node-achilles",
+        "node-baldr",
+        "node-loki"
+      ],
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T06:05:44.883Z"
+    },
+    {
+      "id": "arch-immortal-cosmic-bird-world",
+      "name": "Immortal Cosmic Bird & World Tree",
+      "description": "Solitary ancient sky-birds and wisdom figures perched atop cosmic trees, bringing healing, rebirth, and hidden knowledge.",
+      "color": "#facc15",
+      "nodeIds": [
+        "node-esfandiyar",
+        "node-simurgh",
+        "node-phoenix",
+        "node-odin"
+      ],
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T06:05:44.883Z"
+    },
+    {
+      "id": "arch-cunning-boundary-crossing-",
+      "name": "Cunning Boundary-Crossing Trickster",
+      "description": "Clever rule-breakers who steal divine secrets, shift shapes, or engineer fate’s turning points.",
+      "color": "#f472b6",
+      "nodeIds": [
+        "node-prometheus",
+        "node-baldr",
+        "node-loki"
+      ],
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T06:05:44.883Z"
+    },
+    {
+      "id": "arch-hidden-heir-quest-beyond-d",
+      "name": "Hidden Heir & Quest Beyond Death",
+      "description": "Prophesied rulers raised in secret or seekers crossing the Waters of Death / Land of Darkness for transcendence.",
+      "color": "#2dd4bf",
+      "nodeIds": [
+        "node-kay-khosrow",
+        "node-gilgamesh",
+        "node-enkidu",
+        "node-humbaba",
+        "node-utnapishtim",
+        "node-ishtar"
+      ],
+      "curatedBy": "seed",
+      "createdAt": "2026-12-15T06:05:44.883Z"
+    }
+  ]
+}
